@@ -16,6 +16,8 @@ brew "docker-credential-helper-ecr"
 brew "gh"
 # Distributed revision control system
 brew "git"
+# Agent multiplexer that lives in your terminal
+brew "herdr"
 # Get events and tasks from the macOS calendar database
 brew "ical-buddy"
 # Command-line interface for JFrog products
@@ -28,6 +30,8 @@ brew "luacheck"
 brew "mas"
 # Polyglot runtime manager (asdf rust clone)
 brew "mise"
+# Ambitious Vim-fork focused on extensibility and agility
+brew "neovim"
 # Create, run, and share large language models (LLMs)
 brew "ollama"
 # Search tool like grep and The Silver Searcher
@@ -94,6 +98,8 @@ cask "ghostty"
 cask "hazel"
 # Chromium-based web browser
 cask "helium-browser"
+# Desktop app for terminals and coding agents
+cask "herdr-app"
 # Convert your caps lock key or any of your modifier keys to the hyper key
 cask "hyperkey"
 # Create presentation slides from a Markdown document
@@ -124,8 +130,14 @@ cask "pastebot"
 cask "postico"
 # Sound and audio controller
 cask "soundsource"
+# Minimal GUI for AI code agents
+cask "t3-code"
+# Minimal GUI for AI code agents
+cask "t3-code@nightly"
 # Tool to automate the insertion of frequently used text and graphics
 cask "typinator"
+# CLI for interacting with the Wiz platform
+cask "wizcli"
 # REST, GraphQL and gRPC client
 cask "yaak"
 mas "1Password for Safari", id: 1569813296
@@ -144,13 +156,7 @@ mas "Pages", id: 361309726
 mas "Pixelmator Pro", id: 1289583905
 mas "Play", id: 1596506190
 mas "Reeder", id: 1529448980
-mas "Slack", id: 803453959
 mas "Things", id: 904280696
 mas "Velja", id: 1607635845
 mas "Wipr", id: 1662217862
 mas "Xcode", id: 497799835
-npm "@fsouza/prettierd"
-npm "@typescript/native-preview"
-npm "eslint_d"
-npm "typescript-language-server"
-npm "typescript"
