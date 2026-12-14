@@ -37,6 +37,7 @@ XDG_DATA_HOME ?= $(HOME)/.local/share
 XDG_STATE_HOME ?= $(HOME)/.local/state
 
 NAME ?= 'Dylan Pinn'
+SSH_SIGN_PROGRAM ?= /Applications/1Password.app/Contents/MacOS/op-ssh-sign
 
 BINS = bin/eslint-changed \
 	   bin/git-remove-merged-local \
@@ -76,6 +77,7 @@ git/config: git/config.m4
 		--define=NAME="$(NAME)" \
 		--define=EMAIL="$(EMAIL)" \
 		--define=SIGNING_KEY="$(SIGNING_KEY)" \
+		--define=SSH_SIGN_PROGRAM="$(SSH_SIGN_PROGRAM)" \
 		git/config.m4 > $@
 
 # TODO: not 100% sold on this target name.
