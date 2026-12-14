@@ -1,8 +1,5 @@
 # System-wide ignore file
 
-# Project specific configuration
-.projections.json
-
 # Editor specific configuration
 .nova/
 
