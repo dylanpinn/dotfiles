@@ -29,17 +29,28 @@ vim.keymap.set("n", "<Leader>ai", "mzgg=G`z")
 -- Leader,af formats the whole file.
 vim.keymap.set("n", "<Leader>af", "mzgggqG`z")
 
--- Leader,b list all open buffers.
-vim.keymap.set("n", "<Leader>b", ":buffer <C-d>")
+-- Leader,b pick from the list of open buffers.
+vim.keymap.set("n", "<Leader>b", function()
+	require("mini.pick").builtin.buffers()
+end)
 
 -- Leader,e populates the :edit command to edit a file.
 vim.keymap.set("n", "<Leader>e", ":edit **/*")
 
--- Leader,f populates the :find command to find a file on the path and edit it.
-vim.keymap.set("n", "<Leader>f", ":find *")
+-- Leader,f pick a file to edit.
+vim.keymap.set("n", "<Leader>f", function()
+	require("mini.pick").builtin.files()
+end)
 
--- Leader,g search for text using grep.
-vim.keymap.set("n", "<Leader>g", ":grep<space>")
+-- Leader,g search for text using grep, with live results.
+vim.keymap.set("n", "<Leader>g", function()
+	require("mini.pick").builtin.grep_live()
+end)
+
+-- Leader,h pick from the help tags.
+vim.keymap.set("n", "<Leader>h", function()
+	require("mini.pick").builtin.help()
+end)
 
 -- Leader,m run :make.
 vim.keymap.set("n", "<Leader>m", "<cmd>make<CR>")
