@@ -1,10 +1,7 @@
-" Check if .editorconfig file exists in current project root.  If so then
-" enable and use the built-in EditorConfig plugin.
+" Enable and use the built-in EditorConfig plugin.
+"
+" The plugin searches upwards from each opened file's directory for a
+" .editorconfig, and does nothing when there is none, so it is loaded
+" unconditionally rather than checking the current working directory.
 
-function! CheckForEditorconfig()
-  if filereadable('.editorconfig')
-    packadd editorconfig
-  endif
-endfunction
-
-call CheckForEditorconfig()
+packadd editorconfig
