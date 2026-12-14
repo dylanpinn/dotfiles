@@ -1,13 +1,23 @@
 # Set-up bash prompt.
 #
-# TODO: Add a comment explaining what is happening.
+# The full prompt ("prompt on") shows the working directory, the number of
+# background jobs and the return status of the previous command when they are
+# non-zero, the current git branch and dirty state (via git-prompt), and ends
+# with the usual "$" or "#" prompt sign. "prompt off" switches to a simple
+# "$ " prompt.
 
 #######################################
 # Control bash prompt
 # Globals:
 #   PS1
+#   PS2
+#   PS3
+#   PS4
 # Arguments:
-#   Control argument for prompt.
+#   on    Enable the full prompt.
+#   off   Use a simple prompt.
+#   job   Print the background job count, if non-zero.
+#   ret   Print the previous command's return status, if non-zero.
 #######################################
 function prompt() {
     # First argument determines what to do.
