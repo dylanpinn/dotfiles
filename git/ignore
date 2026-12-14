@@ -8,3 +8,9 @@
 
 # Mise local config
 .mise.local.toml
+
+# Workbench project icon
+.bench/
+
+# Claude Code local settings
+**/.claude/settings.local.json
