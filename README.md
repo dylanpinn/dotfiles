@@ -14,10 +14,14 @@ EMAIL = "you@example.com"
 NAME = "Your Name"
 PROFILE = "personal" # or "work"
 SIGNING_KEY = "ssh-ed25519 ..."
+SSH_SIGN_PROGRAM = "/Applications/1Password.app/Contents/MacOS/op-ssh-sign" # optional
 ```
 
 `PROFILE` selects the Brewfile used by `install-brew`,
 `homebrew/<profile>.Brewfile`.
+
+`SSH_SIGN_PROGRAM` is optional and defaults to 1Password's `op-ssh-sign`; set it
+if your SSH signing program lives elsewhere.
 
 Then install the configuration:
 
