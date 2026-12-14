@@ -80,7 +80,7 @@ git/config: git/config.m4
 		--define=SSH_SIGN_PROGRAM="$(SSH_SIGN_PROGRAM)" \
 		git/config.m4 > $@
 
-# TODO: not 100% sold on this target name.
+# Dump the currently installed Homebrew packages into the profile's Brewfile.
 dump-brew:
 	brew bundle dump --force --file=homebrew/$(PROFILE).Brewfile
 
