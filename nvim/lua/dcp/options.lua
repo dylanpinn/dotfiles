@@ -38,13 +38,13 @@ vim.opt.cpoptions:append("J")
 
 -- Don't break a line after a one-letter word like "I" or "a".
 --
-vim.opt.formatoptions:append({ 1 })
+vim.opt.formatoptions:append("1")
 
 -- Because we are using two spaces for ending sentences.  Vim can determine if the space after an abbreviation such as
 -- "Mr. Pinn" is the end of the sentence or not and then determine if it should be split on it. The 'p' flag makes this
 -- possible.
 --
-vim.opt.formatoptions:append({ "p" })
+vim.opt.formatoptions:append("p")
 
 -- Ignore case when searching.
 --
