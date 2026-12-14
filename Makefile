@@ -4,11 +4,22 @@
 	check \
 	check-lua \
 	check-prettier \
+	dump-brew \
+	format \
+	format-bash \
+	format-lua \
+	format-prettier \
+	format-sh \
 	install \
+	install-bash \
+	install-bin \
 	install-brew \
 	install-git \
 	install-ghostty \
 	install-jj \
+	install-mise \
+	install-npm \
+	install-nvim \
 	install-sh \
 	install-tmux \
 	install-vale \
@@ -16,6 +27,7 @@
 	install-work \
 	lint \
 	lint-bash \
+	lint-lua \
 	lint-sh \
 	lint-vim
 
