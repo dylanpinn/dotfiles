@@ -34,7 +34,7 @@
 [gpg]
 	format = ssh
 [gpg "ssh"]
-	program = "/Applications/1Password.app/Contents/MacOS/op-ssh-sign"
+	program = "SSH_SIGN_PROGRAM"
 [user]
 	signingkey = SIGNING_KEY
 	email = EMAIL
