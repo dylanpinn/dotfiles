@@ -43,6 +43,9 @@ BINS = bin/eslint-changed \
 	   bin/git-remove-merged-local \
        bin/git-stats-loc
 
+BREWFILE = homebrew/$(PROFILE).Brewfile
+BREW_STAMP = $(XDG_STATE_HOME)/brew/$(PROFILE).stamp
+
 all: git/config \
 	$(BINS)
 
@@ -168,10 +171,17 @@ install-work: install-bash install-sh
 	cp -p -- work/bashrc.d/* $(HOME)/.bashrc.d/
 	cp -p -- work/profile.d/* $(HOME)/.profile.d/
 
-# TODO: add this to the install target when it runs only when files have changed.
-install-brew:
-	cp -R -- homebrew/$(PROFILE).Brewfile $(HOME)/.Brewfile
+# Only run brew bundle when the profile's Brewfile has changed (or the installed
+# copy is missing). A per-profile stamp file records the last successful run.
+$(HOME)/.Brewfile: $(BREWFILE)
+	cp -R -- $(BREWFILE) $@
+
+$(BREW_STAMP): $(HOME)/.Brewfile
+	mkdir -p -- $(XDG_STATE_HOME)/brew
 	brew bundle --global --verbose
+	touch $@
+
+install-brew: $(BREW_STAMP)
 	cp -p -- homebrew/profile.d/* $(HOME)/.profile.d/
 
 lint: check\
