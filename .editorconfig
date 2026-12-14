@@ -8,22 +8,14 @@ end_of_line = lf
 insert_final_newline = true
 trim_trailing_whitespace = true
 
-[[bash]]
+# Bash files, including the extensionless bashrc and bash_profile.
+[{bash/bash_profile,bash/bashrc,**/*.bash}]
 indent_style = space
 indent_size = 4
 language_dialect = bash
 
-[*.bash]
-indent_style = space
-indent_size = 4
-language_dialect = bash
-
-[[shell]]
-indent_style = space
-indent_size = 4
-language_dialect = posix
-
-[*.sh]
+# POSIX shell files, including the extensionless sh/profile.
+[{sh/profile,**/*.sh}]
 indent_style = space
 indent_size = 4
 language_dialect = posix
