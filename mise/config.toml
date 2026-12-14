@@ -1,0 +1,5 @@
+[settings]
+idiomatic_version_file_enable_tools = ["node", "dotnet"]
+
+[tools]
+python = "3.13"

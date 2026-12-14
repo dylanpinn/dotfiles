@@ -112,6 +112,8 @@ install-jj: install-git
 
 install-mise: install-bash
 	cp -p -- mise/bashrc.d/* $(HOME)/.bashrc.d/
+	mkdir -p -- $(XDG_CONFIG_HOME)/mise
+	cp -p -- mise/config.toml $(XDG_CONFIG_HOME)/mise/config.toml
 
 install-npm:
 	mkdir -p -- $(XDG_CONFIG_HOME)/npm
