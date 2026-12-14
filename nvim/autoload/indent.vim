@@ -8,11 +8,8 @@ function! indent#Spaces(...) abort
         \ ? a:1
         \ : 0
 
-  " If we have the patch that supports it, set 'softtabstop' to dynamically
-  " mirror the value of 'shiftwidth'; failing that, just copy it
-  let &l:softtabstop = has('patch-7.3.693')
-        \ ? -1
-        \ : &l:shiftwidth
+  " Set 'softtabstop' to dynamically mirror the value of 'shiftwidth'.
+  let &l:softtabstop = -1
 
   call indent#Undo()
 endfunction
