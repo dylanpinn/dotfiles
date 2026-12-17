@@ -16,6 +16,8 @@ brew "docker-credential-helper-ecr"
 brew "gh"
 # Distributed revision control system
 brew "git"
+# Kubernetes package manager
+brew "helm"
 # Agent multiplexer that lives in your terminal
 brew "herdr"
 # Get events and tasks from the macOS calendar database
@@ -24,6 +26,10 @@ brew "ical-buddy"
 brew "jfrog-cli"
 # Lightweight and flexible command-line JSON processor
 brew "jq"
+# OpenID Connect authentication plugin for kubectl
+brew "kubelogin"
+# Kubernetes command-line interface
+brew "kubernetes-cli"
 # Tool for linting and static analysis of Lua code
 brew "luacheck"
 # Mac App Store command-line interface
@@ -72,6 +78,8 @@ cask "appcleaner"
 cask "bbedit"
 # Display management tool
 cask "betterdisplay"
+# Open source IDE for exploring and testing APIs
+cask "bruno"
 # Anthropic's official Claude AI desktop app
 cask "claude"
 # Screen capturing tool
@@ -144,6 +152,7 @@ mas "1Password for Safari", id: 1569813296
 mas "Bear", id: 1091189122
 mas "Craft", id: 1487937127
 mas "Dato", id: 1470584107
+mas "FastScrobbler", id: 6759501541
 mas "Glean for Safari", id: 6444195239
 mas "iA Writer", id: 775737590
 mas "Kagi for Safari", id: 1622835804
@@ -156,7 +165,9 @@ mas "Pages", id: 361309726
 mas "Pixelmator Pro", id: 1289583905
 mas "Play", id: 1596506190
 mas "Reeder", id: 1529448980
+mas "Slack", id: 803453959
 mas "Things", id: 904280696
 mas "Velja", id: 1607635845
 mas "Wipr", id: 1662217862
 mas "Xcode", id: 497799835
+npm "corepack"
