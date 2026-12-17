@@ -1,23 +1,25 @@
-tap "enigmaticdb/super-secret-tap"
-tap "homebrew/bundle"
-tap "homebrew/cask-fonts"
-tap "rconroy293/seventeenlands"
+tap "emmercm/igir", trusted: true
+tap "mattbirchler/tap"
 # Official Amazon AWS command-line interface
 brew "awscli"
 # Bourne-Again SHell, a UNIX command interpreter
 brew "bash"
 # Programmable completion for Bash 4.2+
 brew "bash-completion@2"
-# Create and view interactive cheat sheets for *nix commands
-brew "cheat"
+# Load/unload environment variables based on $PWD
+brew "direnv"
+# Play, record, convert, and stream select audio and video codecs
+brew "ffmpeg"
+# CLI tool for interacting with Forgejo
+brew "forgejo-cli"
+# Libpcap-based NetFlow probe
+brew "fprobe"
 # GitHub command-line tool
 brew "gh"
 # Distributed revision control system
 brew "git"
-# Post-modern modal text editor
-brew "helix"
-# Command-line benchmarking tool
-brew "hyperfine"
+# Improved top (interactive process viewer)
+brew "htop"
 # Lightweight and flexible command-line JSON processor
 brew "jq"
 # Language Server for the Lua language
@@ -30,171 +32,170 @@ brew "m4", link: true
 brew "mas"
 # Polyglot runtime manager (asdf rust clone)
 brew "mise"
+# Is a tool to create, modify and inspect torrent files. Fast
+brew "mkbrr"
 # Ambitious Vim-fork focused on extensibility and agility
-brew "neovim", args: ["HEAD"]
+brew "neovim"
+# Create, run, and share large language models (LLMs)
+brew "ollama"
 # Search tool like grep and The Silver Searcher
 brew "ripgrep"
+# AI coding agent, built for the terminal
+brew "opencode"
+# Cryptography and SSL/TLS Toolkit
+brew "openssl@3"
+# Fast, disk space efficient package manager
+brew "pnpm"
+# Rsync for cloud storage
+brew "rclone"
+# Tools for Multiple Arcade Machine Emulator
+brew "rom-tools"
 # Static analysis and lint tool, for (ba)sh scripts
 brew "shellcheck"
 # Autoformat shell script source code
 brew "shfmt"
 # Opinionated Lua code formatter
 brew "stylua"
-# Simplified and community-driven man pages
-brew "tldr"
 # Terminal multiplexer
 brew "tmux"
-# Display directories as trees (with optional color/HTML output)
-brew "tree"
+# Parser generator tool
+brew "tree-sitter-cli"
+# Extremely fast Python package installer and resolver, written in Rust
+brew "uv"
 # Vi 'workalike' with many additional features
 brew "vim"
 # Vim script Language Lint
 brew "vint"
-# Library to create, extract, and modify Windows Imaging files
-brew "wimlib"
-# Utility to upload MTG Arena data to 17Lands.com
-brew "rconroy293/seventeenlands/seventeenlands"
+# Internet file retriever
+brew "wget"
+# Feature-rich command-line audio/video downloader
+brew "yt-dlp"
+# Zero-setup ROM collection manager that sorts, filters, extracts or archives, p
+brew "emmercm/igir/igir", trusted: true
+# The Birchfeed News Stream in your terminal
+brew "mattbirchler/tap/birchfeed", trusted: true
 # Password manager that keeps all passwords secure behind one password
 cask "1password"
-# Professional graphic design software
-cask "affinity-designer"
-# Professional image editing software
-cask "affinity-photo"
-# Professional desktop publishing software
-cask "affinity-publisher"
+# Terminal interface for Antigravity agents
+cask "antigravity-cli"
 # Application uninstaller
 cask "appcleaner"
-# Chromium based browser
-cask "arc"
-# Data backup and storage service
-cask "backblaze"
+# Multi-track audio editor and recorder
+cask "audacity"
 # Online gaming platform
 cask "battle-net"
 # Text, code, and markup editor
 cask "bbedit"
-# Record and process your ideas
-cask "bike"
 # E-books management software
 cask "calibre"
 # OpenAI's official ChatGPT desktop app
 cask "chatgpt"
+# Anthropic's official Claude AI desktop app
+cask "claude"
+# Terminal-based AI coding assistant
+cask "claude-code@latest"
+# OpenAI's coding agent that runs in your terminal
+cask "codex"
 # GUI companion app for Homebrew
 cask "cork"
-# Download and manage your addons and mods
-cask "curseforge"
+# Disk space visualiser
+cask "daisydisk"
 # API documentation browser and code snippet manager
 cask "dash"
-# Launcher for *Epic Games* games
-cask "epic-games"
 # Web browser
 cask "firefox"
-cask "font-fira-mono"
-cask "font-geist"
-cask "font-geist-mono"
-cask "font-ibm-plex-mono"
-cask "font-input"
-cask "font-intel-one-mono"
-cask "font-inter"
-cask "font-jetbrains-mono"
-cask "font-mona-sans"
-cask "font-monaspace"
-cask "font-nunito"
-cask "font-roboto-mono"
-cask "font-source-code-pro"
-# GIT client
+# Audio editor
+cask "fission"
+# Git client
 cask "fork"
-# Game client
-cask "gog-galaxy"
-# Web browser
-cask "google-chrome"
+# Terminal emulator that uses platform-native UI and GPU acceleration
+cask "ghostty"
+# IRC client
+cask "halloy"
+# Open-source video transcoder
+cask "handbrake-app"
 # Automated organisation
 cask "hazel"
+# Chromium-based web browser
+cask "helium-browser"
+# Convert your caps lock key or any of your modifier keys to the hyper key
+cask "hyperkey"
 # Create presentation slides from a Markdown document
 cask "ia-presenter"
-# Menu bar manager
-cask "jordanbaird-ice"
+# Free and open-source media player
+cask "iina"
+# System monitoring app
+cask "istat-menus"
 # Automation software
 cask "keyboard-maestro"
-# App to manage software development and track bugs
-cask "linear-linear"
-# Software for Logitech devices
-cask "logi-options-plus"
-# Optimise your webcam, headset, and Logi Dock for video meetings
-cask "logitune"
-# Tool to create text-based art
-cask "monodraw"
-# Free and open-source RSS reader
-cask "netnewswire"
+# Custom Discord client
+cask "legcord"
+# Host-based application firewall
+cask "little-snitch"
+# GUI including a set of tools to create, alter and inspect Matroska files (MKV)
+cask "mkvtoolnix-app"
+# Utility to move and zoom windows—on one display
+cask "moom"
+# Tool for editing metadata of audio files including MP3, FLAC, OGG, and more
+cask "mp3tag"
 # Native code editor
 cask "nova"
-# Calculator and converter application
-cask "numi"
 # Replacement for Docker Desktop
 cask "orbstack"
-# Play PC games and connect with your friends
-cask "origin"
-# WebKit based web browser
-cask "orion"
 # Workflow application to improve productivity
 cask "pastebot"
-# Podcast platform
-cask "pocket-casts"
-# HTTP client that helps testing and describing APIs
-cask "rapidapi"
-# Move and resize windows using keyboard shortcuts or snap areas
-cask "rectangle"
+# Imaging utility to install operating systems to a microSD card
+cask "raspberry-pi-imager"
 # Sound and audio controller
 cask "soundsource"
 # Video game digital distribution service
 cask "steam"
-# Application for inspecting installer packages
-cask "suspicious-package"
-# File transfer application
-cask "transmit"
-# Application for configuring any YubiKey
-cask "yubico-yubikey-manager"
-# Multiplayer code editor
-cask "zed"
+# Tool to automate the insertion of frequently used text and graphics
+cask "typinator"
+# REST, GraphQL and gRPC client
+cask "yaak"
 mas "1Password for Safari", id: 1569813296
-mas "Amphetamine", id: 937984704
+mas "Albums", id: 1469948986
 mas "Bear", id: 1091189122
-mas "Boop", id: 1518425043
-mas "ColorSlurp", id: 1287239339
-mas "com.kagimacOS.Kagi-Search", id: 1622835804
+mas "Canva", id: 897446215
+mas "CivilizationVII", id: 6744373452
+mas "Craft", id: 1487937127
+mas "Craft Web Clipper", id: 6748613311
 mas "Developer", id: 640199958
 mas "Flighty", id: 1358823008
-mas "Foodnoms", id: 1479461686
-mas "GameTrack", id: 1136800740
+mas "GoodLinks", id: 1474335294
 mas "Hush", id: 1544743900
-mas "Hyperduck", id: 6444667067
 mas "iA Writer", id: 775737590
-mas "Instapaper", id: 288545208
+mas "Indigo", id: 6763755310
+mas "Infuse", id: 1136220934
 mas "Ivory", id: 6444602274
-mas "Keynote", id: 409183694
-mas "Kindle Classic", id: 405399194
-mas "Little Snitch Mini", id: 1629008763
-mas "Messenger", id: 1480068668
-mas "MusicHarbor", id: 1440405750
+mas "Kagi for Safari", id: 1622835804
+mas "Keynote", id: 361285480
+mas "Knockoff", id: 6788401939
+mas "Longplay", id: 1599401757
+mas "Lungo", id: 1263070803
+mas "Mercury", id: 1621800675
+mas "MusicBox", id: 1614730313
 mas "NepTunes", id: 1006739057
-mas "Numbers", id: 409203825
-mas "Pages", id: 409201541
-mas "Parcel", id: 639968404
+mas "Numbers", id: 361304891
+mas "Pages", id: 361309726
+mas "Parcel", id: 375589283
 mas "Photomator", id: 1444636541
-mas "Pins", id: 1547106997
 mas "Pixelmator Pro", id: 1289583905
 mas "Play", id: 1596506190
-mas "Playgrounds", id: 1496833156
+mas "Quick Subtitles", id: 6747410609
+mas "quick-reads-safari", id: 6759221303
 mas "Reeder", id: 1529448980
-mas "Rippple", id: 1309894528
-mas "Soulver 3", id: 1508732804
-mas "Streaks", id: 963034692
-mas "Subscriptions", id: 1577082754
+mas "Sofa", id: 1276554886
+mas "Tampermonkey", id: 6738342400
 mas "TestFlight", id: 899247664
-mas "The Camelizer", id: 1532579087
+mas "The Unarchiver", id: 425424353
 mas "Things", id: 904280696
-mas "Timery", id: 1425368544
 mas "Velja", id: 1607635845
-mas "Wipr", id: 1320666476
+mas "Wipr", id: 1662217862
 mas "Xcode", id: 497799835
-mas "Yomu", id: 562211012
-mas "‎WhatsApp", id: 310633997
+npm "@fsouza/prettierd"
+npm "@typescript/native-preview"
+npm "eslint_d"
+npm "typescript-language-server"
+npm "typescript"
