@@ -89,6 +89,7 @@ dump-brew:
 
 install: install-bash \
 	install-bin \
+	install-brew \
 	install-git \
 	install-ghostty \
 	install-jj \
